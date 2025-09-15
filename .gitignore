@@ -1,0 +1,53 @@
+# =======================
+# Frontend (Angular)
+# =======================
+/frontend/node_modules
+/frontend/dist
+/frontend/.angular/cache
+/frontend/.sass-cache
+/frontend/npm-debug.log
+/frontend/yarn-error.log
+
+# =======================
+# Backend (Spring Boot / Maven)
+# =======================
+/backend/target/
+!/backend/.mvn/wrapper/maven-wrapper.jar
+!**/backend/src/main/**/target/
+!**/backend/src/test/**/target/
+!/backend/src/main/**/build/
+!/backend/src/test/**/build/
+!/backend/build/
+
+# =======================
+# IDEs / Editors
+# =======================
+.idea/
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.history/*
+
+# =======================
+# System / Miscellaneous
+# =======================
+.DS_Store
+Thumbs.db
+/connect.lock
+/coverage
+/libpeerconnection.log
+testem.log
+/typings
+.apt_generated
+.factorypath
+.springBeans
+.sts4-cache
+/nbproject/private/

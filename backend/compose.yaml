@@ -1,0 +1,14 @@
+services:
+  postgres:
+    image: 'postgres:latest'
+    volumes:
+      - ~/volumes/airbnb/postgresql/:/var/lib/postgresql/data
+      - ./init.sql:/docker-entrypoint-initdb.d/init.sql
+    environment:
+      - POSTGRES_USER=username
+      - POSTGRES_PASSWORD=password
+      - POSTGRES_DB=airbnb_clone
+      - TZ=Asia/Kolkata
+      - PGTZ=Asia/Kolkata
+    ports:
+      - 127.0.0.1:5432:5432
